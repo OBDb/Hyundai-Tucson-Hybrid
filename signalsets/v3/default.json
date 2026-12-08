@@ -797,6 +797,11 @@
     {"id": "TUCSONHYB_DRIVE_MOTOR_T",       "path": "Engine",   "fmt": {"bix": 96,  "len": 16, "blsb": true, "max": 327,   "min": -327,   "div": 100, "sign": true, "unit": "celsius"      }, "name": "Drive motor temperature"},
     {"id": "TUCSONHYB_HEAT_SINK_T_7E3",     "path": "Engine",   "fmt": {"bix": 344, "len": 16, "blsb": true, "max": 3276,  "min": -3276,  "div": 10,  "sign": true, "unit": "celsius"      }, "name": "Heat sink temperature"}
   ]},
+{ "hdr": "7E3", "rax": "7EB", "dbg": true, "cmd": {"22": "E003"}, "freq": 5,
+  "signals": [
+    {"id": "TUCSONHYB_HSG_T", "path": "Engine", "fmt": {"bix": 96,  "len": 16, "blsb": true, "max": 327, "min": -327, "div": 100, "sign": true, "unit": "celsius" }, "name": "Hybrid starter generator temperature"},
+    {"id": "TUCSONHYB_GCU_T", "path": "Engine", "fmt": {"bix": 112, "len": 16, "blsb": true, "max": 327, "min": -327, "div": 100, "sign": true, "unit": "celsius" }, "name": "Generator controller temperature"}
+  ]},
 { "hdr": "7E3", "rax": "7EB", "cmd": {"22": "E009"}, "freq": 1, "dbgfilter": { "to": 2022, "from": 2025 },
   "signals": [
     {"id": "TUCSONHYB_EWP_CURRENT_DC",               "path": "Battery", "fmt": {"bix": 56,  "len": 8, "max": 25.5,            "div": 10, "unit": "amps"  }, "name": "Electric water pump, current DC"},
@@ -807,6 +812,15 @@
     {"id": "TUCSONHYB_EOP_COMMANDED_SPEED",          "path": "Battery", "fmt": {"bix": 152, "len": 8, "max": 5100, "mul": 20,            "unit": "rpm"   }, "name": "Electric oil pump, commanded speed"},
     {"id": "TUCSONHYB_EOP_CURRENT_DC",               "path": "Battery", "fmt": {"bix": 176, "len": 8, "max": 255,                        "unit": "amps"  }, "name": "Electric oil pump, current DC"},
     {"id": "TUCSONHYB_EOP_CURRENT_IQ",               "path": "Battery", "fmt": {"bix": 184, "len": 8, "max": 255,                        "unit": "amps"  }, "name": "Electric oil pump, current IQ"}
+  ]},
+{ "hdr": "7E3", "rax": "7EB", "dbg": true, "cmd": {"22": "E100"}, "freq": 1,
+  "signals": [
+    {"id": "TUCSONHYB_LOW_V_DC_DC_CONV_V",       "path": "Battery", "fmt": {"bix": 48,  "len": 16, "max": 65.53,              "div": 1000,              "unit": "volts"   }, "name": "Low voltage converter output voltage"},
+    {"id": "TUCSONHYB_LOW_V_DC_DC_CONV",         "path": "Battery", "fmt": {"bix": 64,  "len": 16, "max": 655,                "div": 100,               "unit": "amps"    }, "name": "Low voltage converter output current"},
+    {"id": "TUCSONHYB_LOW_V_DC_DC_CONV_INPUT_V", "path": "Battery", "fmt": {"bix": 80,  "len": 16, "max": 6553,               "div": 10,                "unit": "volts"   }, "name": "Low voltage converter input voltage"},
+    {"id": "TUCSONHYB_AUX_BAT_CURRENT",          "path": "Battery", "fmt": {"bix": 112, "len": 16, "max": 328,   "min": -327, "div": 100,  "add": -327, "unit": "amps"    }, "name": "Aux battery current"},
+    {"id": "TUCSONHYB_AUX_BAT_ST_CHG",           "path": "Battery", "fmt": {"bix": 128, "len": 8,  "max": 255,                                          "unit": "percent" }, "name": "Aux battery state of charge"},
+    {"id": "TUCSONHYB_AUX_BAT_T",                "path": "Battery", "fmt": {"bix": 152, "len": 16, "max": 32727, "min": -40,  "div": 2,    "add": -40,  "unit": "celsius" }, "name": "Aux battery temperature"}
   ]},
 { "hdr": "7E4", "rax": "7EC", "dbg": true, "cmd": {"21": "01"}, "freq": 5,
   "signals": [
